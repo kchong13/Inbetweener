@@ -1,0 +1,12 @@
+fps: 24
+backend: torch
+between_per_span: auto
+edge_snap_strength: 0.35
+edge_snap_max_dist: 2.5
+dewobble: true
+hold_ssim_threshold: 0.995
+smear_aspect_thresh: 6.0
+smear_area_frac_max: 0.08
+flow_mask_threshold: 1.5
+make_mov: false
+save_intermediates: true

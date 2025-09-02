@@ -1,0 +1,6 @@
+{
+  "fps": 24,
+  "panels": [
+    { "panel_id": 10, "start": 100, "end": 112, "keys": [100,112], "inbetweens": 3, "ease": "slow-in-out", "smear": false }
+  ]
+}
